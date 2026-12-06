@@ -1,0 +1,26 @@
+{
+  "name": "bloc-rapido",
+  "version": "1.0.0",
+  "description": "Mini bloc de notas multiplataforma",
+  "author": "Tu Nombre",
+  "license": "MIT",
+  "main": "main.js",
+  "build": {
+    "appId": "com.appdock.blocrapido",
+    "productName": "Bloc Rapido",
+    "files": ["main.js", "www/**/*"],
+    "win": {
+      "target": ["nsis"],
+      "artifactName": "BlocRapido-Setup-${version}.${ext}"
+    }
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2",
+    "electron": "^32.2.0",
+    "electron-builder": "^25.1.8"
+  }
+}

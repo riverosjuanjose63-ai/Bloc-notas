@@ -11,7 +11,7 @@
     "files": ["main.js", "www/**/*"],
     "win": {
       "target": ["nsis"],
-      "artifactName": "BlocRapido-Setup-${version}.${ext}"
+      "artifactName": "blocdenotas.${ext}"
     }
   },
   "dependencies": {
